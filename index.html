@@ -368,6 +368,10 @@ p{margin:0}
 /* артисты: цветное фото, вся карточка — кнопка «Подробнее» */
 .slot--art{font:inherit;color:inherit;text-align:left;background:var(--bg-2,#061C15);cursor:pointer;-webkit-appearance:none;appearance:none}
 .slot--art img{filter:saturate(1.08) contrast(1.03)!important;object-position:50% 20%;transition:transform 1s var(--ease-out,ease)}
+/* Keep Natalia Isakova’s full head visible in the artist card and biography. */
+.slot--art img[src$="artist-natalia-isakova.webp"]{object-position:center top;top:16px;height:calc(100% - 16px);transform:none!important}
+.spkd__ph img[src$="artist-natalia-isakova.webp"]{object-position:center top}
+
 @media (hover:hover){.slot--art:hover img{transform:scale(1.04)}}
 .slot--art .slot__t{display:block}
 .slot--art .slot__t > span{display:block;margin-top:4px}
