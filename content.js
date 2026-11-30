@@ -168,6 +168,10 @@ window.CONTENT = {
   // role — подпись под логотипом, как на крупных форумах: «Генеральный партнёр», «Партнёр по диагностике».
   // { name: "Название", logo: "assets/logo-name.svg", group: "media", role: "Информационный партнёр", url: "https://..." }
   logos: [
+    {"name": "DE MARTINO JOURNAL", "logo": "/kontinuum/logo-de-martino.svg", "group": "media", "role": "DE MARTINO JOURNAL · СМИ", "lightLogo": true},
+    {"name": "LIFE MEDIA", "logo": "/kontinuum/logo-life-media.png", "group": "media", "role": "LIFE MEDIA · СМИ", "colorLogo": true},
+    {"name": "AM PRODUCTION", "logo": "/kontinuum/logo-am-production.jpg", "group": "tv", "role": "AM PRODUCTION · СМИ и ТВ", "lightLogo": true},
+    {"name": "HYAMATRIX", "logo": "/kontinuum/logo-hyamatrix.png", "group": "partner", "role": "Участник выставки · подарки", "lightLogo": true},
     {"name": "Искусство жизни · Art of Living", "logo": "/kontinuum/logo-art-of-living.png", "group": "partner", "role": "Партнёр мероприятия", "lightLogo": true, "url": "https://artofliving.ru/", "description": "Международный фонд. Программы по развитию тела, ума и интуиции: дыхание, медитация и йога."},
     {"name": "Школа верховой езды «Спирит»", "logo": "/kontinuum/logo-spirit.svg", "group": "partner", "role": "Партнёр мероприятия", "lightLogo": true},
     {"name": "Журнал «МеценатЪ»", "logo": "/kontinuum/logo-mecenat.png", "group": "partner", "role": "Информационный партнёр", "description": "Общественно-деловой журнал. Издатель — Игорь Трушкин.", "lightLogo": true},
@@ -249,6 +253,7 @@ window.CONTENT = {
         "Лауреат международных фестивалей и конкурсов",
         "Участник ТВ-проектов: «Доброе утро» на Первом канале, «Песни от всей души» Андрея Малахова на «России 1», «Утро на Спасе», «Музыка+» на «Звезде»",
       ] },
+    {"name": "Анастасия ERA Фефилова", "role": "Голосовые и звуковые практики", "photo": "/kontinuum/artist-anastasia-era.svg", "legend": "Основатель Академии проводников нового времени ERA", "about": "Через звучание и вибрации обращается к темам раскрытия сердца, чувствительности и внутренней гармонии. В авторской практике использует лемурийский язык.", "facts": ["Проводник языка света.", "Энерготерапевт, мастер сексуальной энергии."]}
   ],
 
   // Команда. Имена и фото добавить, когда будут; пока показываются роли.
